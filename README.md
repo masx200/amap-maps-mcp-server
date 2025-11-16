@@ -2,6 +2,10 @@
 
 MCP Server for the AMap Map API.
 
+<a href="https://glama.ai/mcp/servers/@masx200/amap-maps-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@masx200/amap-maps-mcp-server/badge" alt="AMap Maps Server MCP server" />
+</a>
+
 ## Setup
 
 ### API Key
